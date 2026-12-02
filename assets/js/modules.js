@@ -1764,27 +1764,21 @@ async function showCase(id) {
       );
 
       report = result.report || null;
-
+      
       if (report) {
         evidence = Array.isArray(report.evidence)
           ? report.evidence
           : evidence;
-
+      
         $("#caseReportNumber").textContent =
           report.nomor || d.nomorLaporan || "-";
-
+      
         $("#caseReporter").textContent =
           report.namaPelapor || d.namaPelapor || "-";
-
-        $("#caseReporterContact").textContent =
-          report.kontakPelapor || d.kontakPelapor || "-";
-
+      
         $("#caseReportedPerson").textContent =
           d.namaTerlapor || report.namaTerlapor || "-";
-
-        $("#caseReportedContact").textContent =
-          d.kontakTerlapor || report.kontakTerlapor || "-";
-        
+      
         $("#caseReportedPosition").textContent =
           d.jabatanTerlapor || report.jabatanTerlapor || "-";
       }
